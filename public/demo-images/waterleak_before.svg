@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#cbd5e1"/>
+  <rect x="0" y="210" width="640" height="190" fill="#475569"/>
+  <!-- Burst pipe & water -->
+  <rect x="120" y="185" width="400" height="28" fill="#64748b"/>
+  <ellipse cx="320" cy="295" rx="180" ry="55" fill="#0284c7" opacity="0.7"/>
+  <ellipse cx="320" cy="290" rx="120" ry="34" fill="#38bdf8" opacity="0.6"/>
+  <path d="M310 195 Q280 120 250 245 M320 195 Q320 100 325 250 M330 195 Q365 125 390 245" stroke="#7dd3fc" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <text x="20" y="380" font-family="sans-serif" font-size="14" fill="#f8fafc" font-weight="bold">BEFORE: Main Pipeline Water Leakage</text>
+</svg>

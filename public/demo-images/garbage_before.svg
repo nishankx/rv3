@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#e2e8f0"/>
+  <rect x="0" y="240" width="640" height="160" fill="#94a3b8"/>
+  <!-- Overflowing bin -->
+  <rect x="240" y="140" width="150" height="145" rx="8" fill="#15803d"/>
+  <rect x="232" y="130" width="166" height="18" rx="4" fill="#166534"/>
+  <!-- Garbage bags & litter piled around -->
+  <ellipse cx="185" cy="275" rx="55" ry="38" fill="#1e293b"/>
+  <ellipse cx="220" cy="288" rx="48" ry="32" fill="#334155"/>
+  <ellipse cx="420" cy="280" rx="60" ry="40" fill="#475569"/>
+  <ellipse cx="465" cy="292" rx="42" ry="28" fill="#1e293b"/>
+  <circle cx="310" cy="118" r="26" fill="#0f172a"/>
+  <circle cx="350" cy="122" r="22" fill="#334155"/>
+  <!-- Litter pieces -->
+  <rect x="130" y="315" width="24" height="14" rx="2" fill="#f59e0b" transform="rotate(-15 130 315)"/>
+  <rect x="495" y="320" width="28" height="16" rx="2" fill="#ef4444" transform="rotate(12 495 320)"/>
+  <rect x="280" y="325" width="22" height="12" rx="2" fill="#3b82f6" transform="rotate(8 280 325)"/>
+  <text x="20" y="380" font-family="sans-serif" font-size="14" fill="#1e293b" font-weight="bold">BEFORE: Overflowing Garbage Dump</text>
+</svg>
