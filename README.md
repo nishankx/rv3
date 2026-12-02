@@ -21,6 +21,18 @@ Build for production:
 npm run build
 ```
 
+## Deploy to Vercel
+
+This repository includes [vercel.json](./vercel.json) with SPA fallback rewrites for React Router (`BrowserRouter`), Vite framework configuration, and static asset caching headers.
+
+1. Push this repository to GitHub/GitLab/Bitbucket and import it in [Vercel](https://vercel.com/new), **or** deploy directly via the CLI:
+   ```bash
+   npx vercel --prod
+   ```
+2. **Build Command**: `npm run build` (auto-detected via `vercel.json`)
+3. **Output Directory**: `dist`
+4. **Environment Variables**: None required for the simulated demo (`VITE_AI_MODE` defaults to `simulated`). Optionally copy values from `.env.example`.
+
 ## Architecture
 
 - `src/services/ai.ts` — Multimodal keyword/filename classifier (supports English + Hindi/Kannada transliterated terms like `gaddha`, `kachra`, `paani`, `batti`), simulated voice transcription, reverse geocoding, and Before/After resolution verification.
